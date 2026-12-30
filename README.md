@@ -28,5 +28,3 @@
 | [맞춤형 재난 문자 대응 웹앱](projects/personalized-disaster-alert-webapp.md) | 개인 상황에 맞춘 재난 대응 안내 웹앱 기획·개발·배포 |
 | [내부정보 유출 방지 시스템](projects/insider-risk-dlp-hackathon.md) | 엔드포인트 감시와 보안 관제 프로토타입, 창의아이디어상 수상 |
 
-
-- `[확인 필요]` 항목은 담당 역할, 지표, 링크를 확인한 뒤 갱신합니다.
