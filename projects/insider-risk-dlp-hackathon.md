@@ -14,7 +14,4 @@
 ## 시스템 구성과 기술
 Python 엔드포인트 에이전트, FastAPI 로그 수집 서버, 규칙·패턴 기반 탐지, SQLite, React/TypeScript 관제 대시보드, Slack 알림, SHA-256
 
-## 산출물
 
-https://drive.google.com/file/d/1UzI4RLQWSkRWui7A5oB5vPDCLEeGNxjI/view?usp=sharing
-시스템 아키텍처·대시보드 화면·시연 영상 링크는 `[공개 링크 추가]`입니다. 데모 화면에 표시된 이벤트 수치는 운영 실적 지표로 사용하지 않습니다.
