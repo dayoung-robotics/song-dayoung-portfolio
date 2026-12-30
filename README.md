@@ -28,15 +28,8 @@
 | [맞춤형 재난 문자 대응 웹앱](projects/personalized-disaster-alert-webapp.md) | 개인 상황에 맞춘 재난 대응 안내 웹앱 기획·개발·배포 |
 | [내부정보 유출 방지 시스템](projects/insider-risk-dlp-hackathon.md) | 엔드포인트 감시와 보안 관제 프로토타입, 창의아이디어상 수상 |
 
-## 정리 기준
 
-- 프로젝트 상세 문서에서 문제, 접근 방법, 결과, 본인 기여를 확인할 수 있도록 구성합니다.
-- 공개 가능한 코드·화면·영상만 연결하고 원본 데이터와 개인정보는 올리지 않습니다.
 - `[확인 필요]` 항목은 담당 역할, 지표, 링크를 확인한 뒤 갱신합니다.
-
-## GitHub 업로드
-
-GitHub 레포를 `origin`으로 연결한 뒤 PowerShell에서 아래 명령으로 변경 사항을 커밋하고 푸시합니다.
 
 ```powershell
 .\publish.ps1 -Message "프로젝트 경험 정리"
