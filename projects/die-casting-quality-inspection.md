@@ -16,9 +16,7 @@
 ## 모델 결과
 - 1단계 정상/불량 판별의 시간 기반 홀드아웃 PR-AUC 기록은 제품 1이 0.281→0.383, 제품 2가 0.268→0.300입니다.
 - 2단계 불량 유형 판별은 교차검증에서 제품 1이 0.493→0.603, 제품 2가 0.469→0.504로 기록됐습니다. 홀드아웃에서는 제품 2가 0.560→0.403으로 낮아져 일반화 성능의 한계도 확인했습니다.
-- 비교 대상 모델과 각 값의 전후 관계는 발표자료·실험 설정을 기준으로 최종 확인이 필요합니다.
 
 ## 사용 기술과 산출물
 Python, Pandas, scikit-learn, XGBoost, Lasso Logistic Regression, React, TypeScript, Vite
-- 웹 데모: `[배포 URL 추가]`
-- 발표자료·코드: `[공개 링크 추가]`
+https://drive.google.com/file/d/1UzI4RLQWSkRWui7A5oB5vPDCLEeGNxjI/view?usp=sharing
