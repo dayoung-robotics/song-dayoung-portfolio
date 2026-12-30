@@ -1,0 +1,10 @@
+# Keep datasets, model weights and local secrets out of the portfolio
+*.csv
+*.parquet
+*.wav
+*.mp3
+*.pt
+*.pth
+*.safetensors
+.env
+
