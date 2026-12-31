@@ -12,7 +12,6 @@
 | 프로젝트 | 핵심 경험 |
 |---|---|
 | [감정·음성 인식](projects/emotion-and-speech-recognition.md) | 음성 감정 분류 및 Whisper 기반 음성 인식 실험 |
-| [BEV 인지 알고리즘 경험](projects/bev-perception.md) | 자율주행 인지 알고리즘 관련 경험 |
 
 ## 로보틱스와 미래차
 
@@ -27,4 +26,3 @@
 |---|---|
 | [맞춤형 재난 문자 대응 웹앱](projects/personalized-disaster-alert-webapp.md) | 개인 상황에 맞춘 재난 대응 안내 웹앱 기획·개발·배포 |
 | [내부정보 유출 방지 시스템](projects/insider-risk-dlp-hackathon.md) | 엔드포인트 감시와 보안 관제 프로토타입, 창의아이디어상 수상 |
-
